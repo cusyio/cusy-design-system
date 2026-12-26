@@ -48,6 +48,7 @@ extensions = [
     "sphinxcontrib.cairosvgconverter",
     "sphinxcontrib.video",
     "sphinx_design",
+    "sphinx_llm.txt",
     "sphinx_sitemap",
 ]
 
@@ -204,3 +205,12 @@ sitemap_excludes = [
     "genindex.html",
 ]
 sitemap_show_lastmod = True
+
+
+# -- Options for llms output -------------------------------------------------
+
+llms_txt_full_build = True
+# Write one Markdown copy per page (page.md) instead of two.
+llms_txt_suffix_mode = "replace"
+# Links are relative without a canonical URL, so local builds work too.
+markdown_http_base = html_baseurl

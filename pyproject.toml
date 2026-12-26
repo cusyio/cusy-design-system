@@ -39,6 +39,7 @@ docs = [
   "maplibre",
   "nbsphinx",
   "sphinx-design",
+  "sphinx-llm",
   "sphinx-sitemap",
   "sphinxcontrib-svg2pdfconverter",
   "sphinxcontrib-video",
